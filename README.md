@@ -12,6 +12,7 @@ A one-page static site: plain HTML and CSS with no build step, hosted on **Cloud
 | `favicon.svg`, `favicon.png`, `apple-touch-icon.png` | "PG" monogram icons |
 | `robots.txt`, `sitemap.xml` | Crawl rules and the sitemap (includes the photo for Google Images) |
 | `_headers` | Cloudflare Pages security and cache headers |
+| `ea77b1c60c639f0f8ee543f459e1596f.txt` | IndexNow key: proves ownership when notifying Bing/Yahoo/DuckDuckGo of updates |
 | `CNAME`, `.nojekyll` | Only used if the site is ever hosted on GitHub Pages instead; Cloudflare ignores them |
 
 ## Hosting setup (already done)
@@ -25,3 +26,9 @@ A one-page static site: plain HTML and CSS with no build step, hosted on **Cloud
 2. Test with the [Rich Results Test](https://search.google.com/test/rich-results) and [Schema validator](https://validator.schema.org/).
 3. **Link back from every profile.** Put `https://piercegorman.com` in the website or bio field on LinkedIn, YouTube, Instagram, and the DHC of Kansas website.
 4. Use the same name, headshot, and one-line description everywhere.
+
+## Notify search engines after a change (IndexNow)
+After a deploy, ping Bing, Yahoo, DuckDuckGo and other IndexNow engines (Google doesn't use IndexNow):
+```bash
+curl -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json' --data '{"host":"piercegorman.com","key":"ea77b1c60c639f0f8ee543f459e1596f","keyLocation":"https://piercegorman.com/ea77b1c60c639f0f8ee543f459e1596f.txt","urlList":["https://piercegorman.com/"]}'
+```
