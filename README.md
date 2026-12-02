@@ -5,11 +5,12 @@ A one-page static site: plain HTML and CSS with no build step, hosted on **Cloud
 ## Files
 | File | Purpose |
 |---|---|
-| `index.html` | The page, including all SEO tags and the JSON-LD (ProfilePage, Person, PodcastSeries) |
+| `index.html` | The page, including all SEO tags and the JSON-LD (WebSite, ProfilePage, Person, Organization) |
+| `404.html` | "Page not found" page so unknown addresses return a real 404 instead of a duplicate homepage |
 | `pierce.jpg` | Bio photo on the page and the image in Google's structured data |
 | `og-image.jpg` | Wide crop used when the link is shared (texts, LinkedIn, etc.) |
 | `favicon.svg`, `favicon.png`, `apple-touch-icon.png` | "PG" monogram icons |
-| `robots.txt`, `sitemap.xml` | Crawl rules and the sitemap |
+| `robots.txt`, `sitemap.xml` | Crawl rules and the sitemap (includes the photo for Google Images) |
 | `_headers` | Cloudflare Pages security and cache headers |
 | `CNAME`, `.nojekyll` | Only used if the site is ever hosted on GitHub Pages instead; Cloudflare ignores them |
 
@@ -22,5 +23,5 @@ A one-page static site: plain HTML and CSS with no build step, hosted on **Cloud
 ## After it's live (for ranking and a knowledge panel)
 1. **Google Search Console**: add `piercegorman.com` as a Domain property (verify with the DNS TXT record it gives you, added in Cloudflare DNS), submit `https://piercegorman.com/sitemap.xml`, and use **URL Inspection → Request indexing**.
 2. Test with the [Rich Results Test](https://search.google.com/test/rich-results) and [Schema validator](https://validator.schema.org/).
-3. **Link back from every profile.** Put `https://piercegorman.com` in the website or bio field on LinkedIn, YouTube, Instagram, the podcast pages, and Traditio.
+3. **Link back from every profile.** Put `https://piercegorman.com` in the website or bio field on LinkedIn, YouTube, Instagram, and the DHC of Kansas website.
 4. Use the same name, headshot, and one-line description everywhere.

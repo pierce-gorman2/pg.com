@@ -3,17 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pierce Gorman | Third-Generation Franchisee &amp; Restaurant Operator</title>
-  <meta name="description" content="Pierce Gorman is a third-generation franchisee with DHC of Kansas, a family-owned Dave's Hot Chicken group, and host of the Restaurant Excellence podcast.">
+  <title>Pierce Gorman | Third-Generation Franchisee, DHC of Kansas</title>
+  <meta name="description" content="Pierce Gorman is a third-generation restaurant franchisee with DHC of Kansas, a family-owned Dave's Hot Chicken franchise group based in Kansas.">
   <meta name="author" content="Pierce Gorman">
-  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="https://piercegorman.com/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="profile">
+  <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Pierce Gorman">
-  <meta property="og:title" content="Pierce Gorman | Third-Generation Franchisee &amp; Restaurant Operator">
-  <meta property="og:description" content="Pierce Gorman is a third-generation franchisee with DHC of Kansas, a family-owned Dave's Hot Chicken group, and host of the Restaurant Excellence podcast.">
+  <meta property="og:title" content="Pierce Gorman | Third-Generation Franchisee, DHC of Kansas">
+  <meta property="og:description" content="Pierce Gorman is a third-generation restaurant franchisee with DHC of Kansas, a family-owned Dave's Hot Chicken franchise group based in Kansas.">
   <meta property="og:url" content="https://piercegorman.com/">
   <meta property="og:image" content="https://piercegorman.com/og-image.jpg">
   <meta property="og:image:width" content="768">
@@ -24,64 +25,83 @@
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Pierce Gorman | Third-Generation Franchisee &amp; Restaurant Operator">
-  <meta name="twitter:description" content="Pierce Gorman is a third-generation franchisee with DHC of Kansas, a family-owned Dave's Hot Chicken group, and host of the Restaurant Excellence podcast.">
+  <meta name="twitter:title" content="Pierce Gorman | Third-Generation Franchisee, DHC of Kansas">
+  <meta name="twitter:description" content="Pierce Gorman is a third-generation restaurant franchisee with DHC of Kansas, a family-owned Dave's Hot Chicken franchise group based in Kansas.">
   <meta name="twitter:image" content="https://piercegorman.com/og-image.jpg">
   <meta name="twitter:image:alt" content="Pierce Gorman with his wife, Hannah, and their son">
 
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="favicon.png" type="image/png" sizes="180x180">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.png" type="image/png" sizes="180x180">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="theme-color" content="#faf8f5">
 
+  <link rel="preload" as="image" href="/pierce.jpg" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Inter:wght@400;500&amp;display=swap">
 
-  <!-- Structured data: ProfilePage whose main entity is the Person.
-       Add each profile URL to "sameAs" as soon as you have it. -->
+  <!-- Structured data for Google: WebSite + ProfilePage + Person.
+       Add any new profile URL of Pierce's to the Person "sameAs" list. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebSite",
+        "@id": "https://piercegorman.com/#website",
+        "url": "https://piercegorman.com/",
+        "name": "Pierce Gorman",
+        "inLanguage": "en-US",
+        "publisher": { "@id": "https://piercegorman.com/#person" }
+      },
+      {
         "@type": "ProfilePage",
         "@id": "https://piercegorman.com/#profilepage",
         "url": "https://piercegorman.com/",
-        "name": "Pierce Gorman",
-        "dateModified": "2026-11-25",
+        "name": "Pierce Gorman | Third-Generation Franchisee, DHC of Kansas",
+        "inLanguage": "en-US",
+        "isPartOf": { "@id": "https://piercegorman.com/#website" },
+        "dateCreated": "2026-11-24",
+        "dateModified": "2026-12-02",
+        "primaryImageOfPage": { "@id": "https://piercegorman.com/#photo" },
         "mainEntity": { "@id": "https://piercegorman.com/#person" }
       },
       {
         "@type": "Person",
         "@id": "https://piercegorman.com/#person",
         "name": "Pierce Gorman",
+        "givenName": "Pierce",
+        "familyName": "Gorman",
         "url": "https://piercegorman.com/",
-        "image": "https://piercegorman.com/pierce.jpg",
-        "jobTitle": "Franchisee",
-        "worksFor": {
-          "@type": "Organization",
-          "name": "DHC of Kansas"
+        "image": {
+          "@type": "ImageObject",
+          "@id": "https://piercegorman.com/#photo",
+          "url": "https://piercegorman.com/pierce.jpg",
+          "width": 480,
+          "height": 600,
+          "caption": "Pierce Gorman with his wife, Hannah, and their son"
         },
-        "description": "Pierce Gorman is a third-generation franchisee with DHC of Kansas, a family-owned Dave's Hot Chicken franchise group, and host of the Restaurant Excellence podcast.",
+        "jobTitle": "Franchisee",
+        "description": "Pierce Gorman is a third-generation restaurant franchisee with DHC of Kansas, a family-owned Dave's Hot Chicken franchise group based in Kansas.",
+        "worksFor": { "@id": "https://piercegorman.com/#dhc" },
+        "homeLocation": {
+          "@type": "AdministrativeArea",
+          "name": "Kansas",
+          "containedInPlace": { "@type": "Country", "name": "United States" }
+        },
+        "knowsAbout": ["Franchising", "Restaurant operations", "Dave's Hot Chicken"],
         "sameAs": [
-          "https://traditio.co",
           "https://www.linkedin.com/in/piercegorman/",
           "https://www.youtube.com/@PierceGorman",
           "https://www.instagram.com/pierce.gorman/"
         ]
       },
       {
-        "@type": "PodcastSeries",
-        "@id": "https://piercegorman.com/#podcast",
-        "name": "Restaurant Excellence",
-        "url": "https://podcasts.apple.com/podcast/id6837742365",
-        "author": { "@id": "https://piercegorman.com/#person" },
-        "sameAs": [
-          "https://podcasts.apple.com/podcast/id6837742365",
-          "https://open.spotify.com/show/5iheZRkkp84TeYnAE0feHT",
-          "https://www.instagram.com/restaurant.excellence/"
-        ]
+        "@type": "Organization",
+        "@id": "https://piercegorman.com/#dhc",
+        "name": "DHC of Kansas",
+        "url": "https://dhcofkansas.com/",
+        "description": "A family-owned Dave's Hot Chicken franchise group in Kansas."
       }
     ]
   }
@@ -130,7 +150,6 @@
       display: block;
       width: 100%; height: 100%;
       object-fit: cover;
-      object-position: center;
     }
     h1 {
       font-family: var(--serif);
@@ -146,19 +165,33 @@
       margin: 0 0 2.5rem;
       line-height: 1.6;
     }
-    .tagline span { color: var(--accent); padding: 0 .35em; }
+    .tagline .sep { color: var(--accent); padding: 0 .35em; }
+    .label {
+      font-family: var(--sans);
+      font-size: .75rem;
+      font-weight: 500;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 1rem;
+    }
     .bio {
       border-top: 1px solid var(--rule);
       padding-top: 2.25rem;
     }
     .bio p { margin: 0 0 1.25rem; }
-    nav { margin-top: 2.75rem; }
-    nav ul {
+    a { color: inherit; }
+    .bio a, .tagline a {
+      text-decoration: none;
+      border-bottom: 1px solid var(--rule);
+      transition: color .15s, border-color .15s;
+    }
+    .links { margin-top: 2.75rem; }
+    .links ul {
       list-style: none; margin: 0; padding: 0;
       display: flex; flex-wrap: wrap; gap: .75rem 1.75rem;
     }
-    nav a {
-      color: var(--ink);
+    .links a {
       font-weight: 500;
       font-size: .9375rem;
       text-decoration: none;
@@ -166,15 +199,7 @@
       padding-bottom: 2px;
       transition: color .15s, border-color .15s;
     }
-    .podcast {
-      margin: 1.5rem 0 0;
-      display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 1.25rem;
-    }
-    .podcast span {
-      flex-basis: 100%;
-      font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
-    }
-    nav a:hover, nav a:focus-visible { color: var(--accent); border-color: var(--accent); }
+    a:hover, a:focus-visible { color: var(--accent); border-color: var(--accent); }
     a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
     footer {
       max-width: 38rem; margin: 0 auto; padding: 0 1.5rem 3rem;
@@ -188,34 +213,29 @@
   <main id="content">
     <header>
       <figure class="photo">
-        <img src="pierce.jpg" alt="Pierce Gorman with his wife, Hannah, and their son" width="480" height="600" fetchpriority="high" decoding="async">
+        <img src="/pierce.jpg" alt="Pierce Gorman with his wife, Hannah, and their son" width="480" height="600" fetchpriority="high" decoding="async">
       </figure>
       <h1>Pierce Gorman</h1>
-      <p class="tagline">Third-generation franchisee<span aria-hidden="true">|</span>DHC of Kansas<span aria-hidden="true">|</span>Host of Restaurant Excellence</p>
+      <p class="tagline">Third-generation franchisee<span class="sep" aria-hidden="true">|</span><a href="https://dhcofkansas.com/" target="_blank" rel="noopener">DHC of Kansas</a></p>
     </header>
 
-    <section class="bio" aria-label="About Pierce Gorman">
-      <p>Pierce Gorman is a third-generation franchisee with DHC of Kansas, a family-owned Dave's Hot Chicken franchise group. His family's franchising story spans 42 years — it began when his grandparents moved from Michigan with four kids to open a Little Caesars in San Antonio.</p>
-      <p>Pierce's mission is to glorify God by creating innumerable opportunities for his team, and he plans to do that by becoming the best franchisee and restaurant operator in the world. He hosts the Restaurant Excellence podcast — an open diary of what he's learning along the way.</p>
+    <section class="bio" aria-labelledby="about-heading">
+      <h2 class="label" id="about-heading">About Pierce</h2>
+      <p>Pierce Gorman is a third-generation franchisee with <a href="https://dhcofkansas.com/" target="_blank" rel="noopener">DHC of Kansas</a>, a family-owned Dave's Hot Chicken franchise group. His family's franchising story spans 42 years — it began when his grandparents moved from Michigan with four kids to open a Little Caesars in San Antonio.</p>
+      <p>Pierce's mission is to glorify God by creating innumerable opportunities for his team, and he plans to do that by becoming the best franchisee and restaurant operator in the world.</p>
       <p>He lives in Kansas with his wife, Hannah, and their son.</p>
     </section>
 
-    <nav aria-label="Links">
+    <nav class="links" aria-labelledby="links-heading">
+      <h2 class="label" id="links-heading">Find Pierce online</h2>
       <ul>
-        <li><a href="https://traditio.co" target="_blank" rel="me noopener">Traditio</a></li>
+        <li><a href="https://dhcofkansas.com/" target="_blank" rel="noopener">DHC of Kansas</a></li>
         <li><a href="https://www.linkedin.com/in/piercegorman/" target="_blank" rel="me noopener">LinkedIn</a></li>
         <li><a href="https://www.youtube.com/@PierceGorman" target="_blank" rel="me noopener">YouTube</a></li>
         <li><a href="https://www.instagram.com/pierce.gorman/" target="_blank" rel="me noopener">Instagram</a></li>
       </ul>
-      <p class="podcast"><span>Restaurant Excellence podcast</span>
-        <a href="https://podcasts.apple.com/podcast/id6837742365" target="_blank" rel="me noopener">Apple Podcasts</a>
-        <a href="https://open.spotify.com/show/5iheZRkkp84TeYnAE0feHT" target="_blank" rel="me noopener">Spotify</a>
-        <a href="https://www.instagram.com/restaurant.excellence/" target="_blank" rel="me noopener">Instagram</a>
-        <!-- TODO: uncomment once the YouTube channel exists, and add the URL back to the PodcastSeries "sameAs" above
-        <a href="https://www.youtube.com/@RestaurantExcellence" target="_blank" rel="me noopener">YouTube</a> -->
-      </p>
     </nav>
   </main>
-  <footer>© 2026 Pierce Gorman</footer>
+  <footer>© 2026 Pierce Gorman · Kansas</footer>
 </body>
 </html>
